@@ -23,7 +23,7 @@
 - **Dependencies**: ox_lib  
 - **Preview**: [YouTube](https://youtu.be/tlpdaLniVws)  
 - **Price**: $29.99  
-- **Purchase**: [Tebex](https://store.vipex.dev/package/appearance)  
+- **Purchase**: [Store](https://store.vipex.dev/package/appearance)  
 
 ---
 
